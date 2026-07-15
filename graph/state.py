@@ -8,13 +8,15 @@ class GraphState(TypedDict):
     Attributes:
         user_prompt (str): The user's prompt or input.
         generated_code (str): The code generated based on the user's prompt.
-        unit_tests (str): The unit tests associated with the generated code.
-        feedback_logs (str): Logs containing feedback on the generated code.
+        pytest_tests (str): The pytest unit tests associated with the generated code.
+        feedback_logs (tuple[bool, str]): Logs containing feedback on the generated code.
         attempts (int): The number of attempts made to generate code.
+        review (str): A review or summary of the generated code and tests.
     """
 
     user_prompt: str
     generated_code: str
-    unit_tests: str
-    feedback_logs: str
+    pytest_tests: str
+    feedback_logs: tuple[bool, str] = (True, "Initial state: No feedback yet.")
     attempts: int = 0
+    review: str
