@@ -21,7 +21,7 @@ def decide_to_make_review(state: GraphState) -> bool:
     )
     attempts = state.get("attempts", 0)
 
-    if not feedback_logs[0] and attempts < MAX_ATTEMPTS:
+    if not feedback_logs[0] and attempts <= MAX_ATTEMPTS:
         return REVIEW
     return END
 
