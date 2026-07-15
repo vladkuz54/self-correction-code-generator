@@ -23,6 +23,5 @@ def review(state: GraphState) -> Dict[str, Any]:
     )
 
     return {
-        "feedback_logs": (True, "Review completed successfully."),
         "review": review_output.review,
     }
