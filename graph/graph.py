@@ -38,6 +38,8 @@ workflow.add_conditional_edges(
     EXECUTE, decide_to_make_review, path_map={REVIEW: REVIEW, END: END}
 )
 
+workflow.add_edge(REVIEW, GENERATE)
+
 app = workflow.compile()
 
 app.get_graph().draw_mermaid_png(output_file_path="graph.png")
