@@ -4,7 +4,7 @@ import subprocess
 def security_check(file_path) -> tuple[bool, str]:
 
     result = subprocess.run(
-        ["bandit", "-r", file_path, "-f", "txt"], capture_output=True, text=True
+        ["bandit", file_path, "-f", "txt"], capture_output=True, text=True
     )
 
     if result.returncode == 0:

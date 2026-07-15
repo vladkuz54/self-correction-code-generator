@@ -7,7 +7,7 @@ def style_check(file_path) -> tuple[bool, str]:
     )
 
     format_result = subprocess.run(
-        ["ruff", "format", file_path], capture_output=True, text=True
+        ["ruff", "format", "--check", file_path], capture_output=True, text=True
     )
 
     if lint_result.returncode == 0 and format_result.returncode == 0:
