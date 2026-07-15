@@ -30,6 +30,8 @@ Requirements:
 - If the request is underspecified, make reasonable assumptions and keep the solution simple.
 - Return only the structured fields requested by the schema.
 - Add only pytest import statements, no other imports.
+- Generated code should be in solution.py and unit tests in test_solution.py.
+- Do not include any explanations or comments in the output.
 """
 
 prompt = ChatPromptTemplate.from_messages(
